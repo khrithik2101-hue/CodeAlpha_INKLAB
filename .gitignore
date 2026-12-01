@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+*.tsbuildinfo
+backend/datasets/
+backend/models/*.h5
+backend/models/*.keras
+backend/checkpoints/
+backend/storage/* 
+!backend/storage/.gitkeep 
